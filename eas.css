@@ -1,0 +1,55 @@
+.titlecontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px; 
+    
+}
+
+p{
+    text-align: center;
+    font-size: 36px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+button{
+    width: 150px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 28px;
+    
+    
+}
+
+#canvasContainer{
+    display: flex;
+    justify-content: center;
+}
+#canvas{
+    border:5px, solid, black;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 960px;
+    height: 960px;
+    
+   
+  
+    
+    
+     
+}
+
+.squares{
+    background-color: lightcoral;
+    flex-grow: 1;
+    border: none;
+    
+   
+}
+
+.colored-in{
+    background-color: black;
+}
